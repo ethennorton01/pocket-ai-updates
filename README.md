@@ -7,10 +7,10 @@ This repository hosts offline maps and encrypted resources for Pocket AI Desktop
 Open **Tools → Updates & repair** to check your version. Back up the USB before installing an update. Pocket AI verifies each signed update on your PC.
 
 - **2026.12.20.1 through 2026.12.20.4** — Download the [Windows compatibility update](https://pocketaiusa.com/usb-updates/windows-2026122006.pai) first. Choose the manual update option and select the downloaded file. Exit Pocket AI and reopen it. Confirm that the version ends in .6 before continuing.
-- **2026.12.20.6 through 2026.12.20.8** — Check for updates and install the offered version. You can also [download the Windows update](https://pocketaiusa.com/usb-updates/windows-2026122009.pai) and select it manually.
-- **2026.12.20.9** — You're up to date. Run Quick check after restarting.
+- **2026.12.20.6 through 2026.12.21.6** — Check for updates and install the offered version. You can also [download the Windows update](https://pocketaiusa.com/usb-updates/windows-2026122107.pai) and select it manually.
+- **2026.12.21.7** — You're up to date. Run Quick check after restarting.
 
-The latest release keeps text chats on your chosen model. Light is the default. To prepare Advanced on a trusted PC before your first question, select **Save Advanced** in AI performance. Allow 7.91 GB for the copy.
+The Windows update refreshes the Tools menu, settings and vault controls. It preserves your existing launchers and local files. Light is the default. To prepare Advanced on a trusted PC before your first question, select **Save Advanced** in AI performance. Allow 7.91 GB for the copy.
 
 ## Offline maps
 
