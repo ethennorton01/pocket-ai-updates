@@ -2,3 +2,6 @@
 !.gitignore
 !README.md
 !usb-release.json
+!usb-release-next.json
+!usb-updates/
+!usb-updates/windows-2026122209.pai
