@@ -1,8 +1,18 @@
 # Pocket AI downloads
 
-This repository mirrors Pocket AI's signed USB update feeds and compatibility update. The larger 2026.12.24.11 package is published as a GitHub release asset so existing USB copies can download it after verifying the signed feed.
+Pocket AI USB uses two signed update channels. Check the installed version in **Tools → Updates & repair** on Windows. Let the app select the package for your drive.
+
+## New drives running 2026.12.29.12
+
+These drives use a separate signing key. The [signed .12 recovery package](https://github.com/ethennorton01/pocket-ai-updates/releases/tag/usb-new-2026.12.29.12) is for a USB already running .12. It cannot upgrade an earlier drive or install Pocket AI on a blank USB.
+
+- For a damaged app file, choose **Quick check** and then **Repair app files** if offered. Exit completely and reopen the same drive. **Full check** also checks the larger files. Keep your drive and contact Pocket AI if a replacement is needed.
+- In **Maps → Saved maps**, select a country and region. Download the missing parts, verify the saved files and reopen them offline before traveling. The [map catalog](https://pocketaiusa.com/maps/) also supports manual downloads.
+- Save every numbered part of a large personal backup. Keep the parts together, open each one to check it and retain the originals.
 
 ## Pocket AI USB
+
+**Existing drives on 2026.12.24.11 and earlier** keep their original update channel. A drive on .11 can report that it is current. Do not select a .12 package on these drives.
 
 Open **Tools → Updates & repair** and choose **Check for updates**. Back up the USB first. Let Pocket AI verify and install each signed update, then restart and check again when prompted.
 

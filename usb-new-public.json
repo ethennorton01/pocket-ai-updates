@@ -1,0 +1,6 @@
+{
+  "channel": "new-drives-v1",
+  "algorithm": "Ed25519",
+  "spki": "MCowBQYDK2VwAyEAxZM4jQw19OGyYtOZjQsoF3nvwXFXtaSz5C7ygG8NGZA=",
+  "sha256": "ef77f2240bfdab2c987545455ec008cdd35f5299d4b4864a3d233f8bf2cc0643"
+}

@@ -5,3 +5,6 @@
 !usb-release-next.json
 !usb-updates/
 !usb-updates/windows-2026122209.pai
+!.gitattributes
+!usb-new-public.json
+!usb-release-new-drives.json
